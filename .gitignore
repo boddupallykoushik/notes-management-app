@@ -1,0 +1,12 @@
+# Node files
+node_modules/
+
+# Python cache
+__pycache__/
+venv/
+
+# Database
+backend/database.db
+
+# React build
+frontend/build/
